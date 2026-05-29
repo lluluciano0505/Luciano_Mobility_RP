@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large data files
+data/yjmob100k/*.csv
+data/yjmob100k/*.parquet
+data/**/.DS_Store
+
+# Model weights (large binaries)
+models/pilot_model.pt
+models/pilot_embeddings.npy
+
+# Proposal doc (personal)
+probabilistic_prism_proposal_v2.docx
